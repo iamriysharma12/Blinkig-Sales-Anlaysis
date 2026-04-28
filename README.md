@@ -1,0 +1,1 @@
+# Blinkig-Sales-Anlaysis
